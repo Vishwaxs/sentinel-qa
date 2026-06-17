@@ -1,0 +1,23 @@
+# --- Test runner & plugins ---
+pytest==8.3.4
+pytest-xdist==3.6.1          # parallel execution: pytest -n auto
+pytest-html==4.1.1           # self-contained HTML report
+allure-pytest==2.13.5        # rich Allure report (screenshots/traces attached)
+
+# --- UI automation ---
+playwright==1.49.1
+
+# --- API testing ---
+httpx==0.28.1
+tenacity==9.0.0              # retry idempotent reads on transient failures
+
+# --- Config & validation ---
+pydantic==2.10.4
+pydantic-settings==2.7.0
+python-dotenv==1.0.1
+
+# --- Performance ---
+locust==2.32.4
+
+# --- Lint / format ---
+ruff==0.8.4

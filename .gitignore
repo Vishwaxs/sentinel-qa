@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Secrets / local config
+.env
+.env.local
+
+# Pytest / reports
+.pytest_cache/
+reports/*
+!reports/.gitkeep
+
+# Playwright
+playwright-report/
+test-results/
+videos/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

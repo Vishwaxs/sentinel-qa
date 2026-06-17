@@ -1,0 +1,8 @@
+# Normalise line endings: text files stored as LF in the repo.
+* text=auto eol=lf
+
+# Treat known binaries as binary (no EOL conversion).
+*.png binary
+*.jpg binary
+*.zip binary
+*.ico binary

@@ -1,0 +1,17 @@
+# Run the suite in a container identical to CI:
+#   docker compose run --rm qa-runner               # smoke gate (default)
+#   docker compose run --rm qa-runner pytest -m api # any other selection
+services:
+  qa-runner:
+    build: .
+    image: sentinel-qa:latest
+    environment:
+      UI_BASE_URL: ${UI_BASE_URL:-https://www.saucedemo.com}
+      API_BASE_URL: ${API_BASE_URL:-https://fakestoreapi.com}
+      BROWSER: ${BROWSER:-chromium}
+      HEADLESS: "true"
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    volumes:
+      # Persist HTML report, screenshots, traces, and allure-results to the host.
+      - ./reports:/app/reports
+    command: ["pytest", "-m", "smoke"]

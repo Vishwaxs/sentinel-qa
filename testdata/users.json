@@ -1,0 +1,17 @@
+{
+  "standard": {
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "description": "Happy-path user with full access."
+  },
+  "locked_out": {
+    "username": "locked_out_user",
+    "password": "secret_sauce",
+    "description": "User blocked at login; used for negative auth coverage."
+  },
+  "problem": {
+    "username": "problem_user",
+    "password": "secret_sauce",
+    "description": "User with seeded UI defects; useful for visual/regression checks."
+  }
+}
