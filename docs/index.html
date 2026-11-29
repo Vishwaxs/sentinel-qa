@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SentinelQA — Test Automation Report</title>
+  <style>
+    :root { --bg: #0d1117; --card: #161b22; --border: #30363d; --text: #c9d1d9; --accent: #58a6ff; --green: #3fb950; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; display: flex; flex-direction: column; align-items: center; padding: 3rem 1.5rem; }
+    .container { max-width: 640px; width: 100%; }
+    h1 { font-size: 2rem; color: #fff; margin-bottom: 0.5rem; }
+    .subtitle { color: #8b949e; margin-bottom: 2rem; font-size: 1.1rem; }
+    .badge-row { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 2rem; }
+    .badge-row img { height: 20px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 6px; padding: 1.5rem; margin-bottom: 1.25rem; }
+    .card h2 { font-size: 1.1rem; color: #fff; margin-bottom: 0.75rem; }
+    .card p { line-height: 1.6; margin-bottom: 0.75rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .layers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; margin: 1rem 0; }
+    .layer { background: var(--bg); border: 1px solid var(--border); border-radius: 6px; padding: 1rem; text-align: center; }
+    .layer .icon { font-size: 1.5rem; margin-bottom: 0.25rem; }
+    .layer .label { font-size: 0.85rem; color: #8b949e; }
+    .layer .value { font-weight: 600; color: #fff; }
+    .btn { display: inline-block; background: #238636; color: #fff; padding: 0.6rem 1.5rem; border-radius: 6px; font-weight: 600; margin-top: 0.5rem; }
+    .btn:hover { background: #2ea043; text-decoration: none; }
+    footer { margin-top: 2rem; color: #484f58; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🛡️ SentinelQA</h1>
+    <p class="subtitle">Enterprise Test Automation Framework</p>
+
+    <div class="badge-row">
+      <a href="https://github.com/Vishwaxs/sentinel-qa/actions/workflows/ci.yml"><img src="https://github.com/Vishwaxs/sentinel-qa/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+      <img src="https://img.shields.io/badge/python-3.11%2B-blue.svg" alt="Python">
+      <img src="https://img.shields.io/badge/UI-Playwright-2EAD33.svg" alt="Playwright">
+      <img src="https://img.shields.io/badge/lint-ruff-261230.svg" alt="ruff">
+    </div>
+
+    <div class="card">
+      <h2>What is SentinelQA?</h2>
+      <p>A production-grade Python test-automation framework that unifies <strong>UI</strong> (Playwright), <strong>API</strong> (httpx + Pydantic contracts), and <strong>performance</strong> (Locust) testing behind one clean, data-driven, CI-gated architecture.</p>
+      <div class="layers">
+        <div class="layer"><div class="icon">🌐</div><div class="value">UI</div><div class="label">Playwright</div></div>
+        <div class="layer"><div class="icon">🔌</div><div class="value">API</div><div class="label">httpx + Pydantic</div></div>
+        <div class="layer"><div class="icon">⚡</div><div class="value">Perf</div><div class="label">Locust</div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Latest Test Report</h2>
+      <p>The CI pipeline runs lint, API tests, UI smoke tests across Chromium, Firefox and WebKit in parallel, and a Locust performance smoke test on every push.</p>
+      <a href="./report.html" class="btn">View HTML Report →</a>
+    </div>
+
+    <div class="card">
+      <h2>Source Code</h2>
+      <p>Browse the framework source, page objects, test suites, and CI configuration:</p>
+      <p><a href="https://github.com/Vishwaxs/sentinel-qa">github.com/Vishwaxs/sentinel-qa</a></p>
+    </div>
+
+    <footer>Built by Vishwas Vashishtha · MIT License</footer>
+  </div>
+</body>
+</html>
