@@ -14,7 +14,11 @@ execution, and Allure reporting.
 
 > **Targets under test (out of the box):** the public [SauceDemo](https://www.saucedemo.com)
 > web app for UI and the [FakeStore](https://fakestoreapi.com) REST API for API tests — so the
-> suite runs green immediately, with zero setup, on any machine or CI runner.
+> suite runs green locally with zero setup. *(Note: in GitHub Actions, `fakestoreapi.com`
+> returns Cloudflare 403 to cloud runner IPs, so CI overrides `API_BASE_URL` to run against the
+> in-repo FakeStore-compatible contract server in `tests/mock_server.py`.)*
+>
+> **Live HTML Report (GitHub Pages):** https://vishwaxs.github.io/sentinel-qa/
 
 ---
 
